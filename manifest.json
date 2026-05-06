@@ -1,0 +1,63 @@
+{
+  "version": "1.0.0",
+  "designSystems": {
+    "indian-startup": {
+      "description": "Modern Indian startup — bold indigo + amber, Noto Sans, structured grid",
+      "category": "Indian Market",
+      "tags": ["startup", "india", "modern", "bold"]
+    },
+    "fintech-india": {
+      "description": "Indian fintech — Paytm/PhonePe inspired, green + white, trustworthy",
+      "category": "Fintech",
+      "tags": ["fintech", "india", "payments", "trust"]
+    },
+    "edtech-india": {
+      "description": "Indian edtech — BYJU'S/Unacademy inspired, bright + playful, Sans forgetica",
+      "category": "EdTech",
+      "tags": ["edtech", "india", "education", "playful"]
+    },
+    "swiggy": {
+      "description": "Food delivery — orange + dark, warm, appetizing, rounded",
+      "category": "Food & Delivery",
+      "tags": ["food", "delivery", "swiggy", "orange"]
+    },
+    "airtel": {
+      "description": "Telecom — red + white, Airtel-inspired, bold typography",
+      "category": "Telecom",
+      "tags": ["telecom", "airtel", "red", "corporate"]
+    },
+    "gov-in": {
+      "description": "Indian government portal — Ashoka Chakra blue + white, formal, accessible",
+      "category": "Government",
+      "tags": ["government", "india", "portal", "accessibility"]
+    },
+    "portfolio-pro": {
+      "description": "Professional portfolio — minimal, serif + sans, dark mode first",
+      "category": "Personal",
+      "tags": ["portfolio", "minimal", "professional", "dark-mode"]
+    },
+    "saas-launchpad": {
+      "description": "SaaS landing — Stripe-inspired, clean purple gradients, startup-grade",
+      "category": "SaaS",
+      "tags": ["saas", "landing", "startup", "clean"]
+    }
+  },
+  "skills": {
+    "portfolio-site": {
+      "description": "Generate a professional portfolio website with project showcase, about, and contact sections"
+    },
+    "startup-landing": {
+      "description": "Single-page startup landing: hero, features, social proof, pricing, CTA"
+    },
+    "edtech-course": {
+      "description": "Course landing page with curriculum, instructor bio, reviews, and enrollment CTA"
+    },
+    "restaurant-menu": {
+      "description": "Restaurant menu with categories, dishes, prices, and dietary tags"
+    },
+    "appointment-booking": {
+      "description": "Service booking UI: calendar, time slots, form, confirmation flow"
+    }
+  },
+  "templates": {}
+}

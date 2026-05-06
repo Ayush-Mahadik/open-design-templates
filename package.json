@@ -1,0 +1,30 @@
+{
+  "name": "open-design-templates",
+  "version": "1.0.0",
+  "description": "Ready-to-use design systems, skills, and templates for Open Design (nexu-io/open-design). One-click installation for Indian market, startup, and enterprise design artifacts.",
+  "license": "MIT",
+  "homepage": "https://github.com/Ayush-Mahadik/open-design-templates",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Ayush-Mahadik/open-design-templates"
+  },
+  "bin": {
+    "od-templates": "./bin/od-templates.js"
+  },
+  "scripts": {
+    "prepublishOnly": "node bin/od-templates.js --build-registry",
+    "build": "node bin/od-templates.js --build-registry"
+  },
+  "keywords": [
+    "open-design",
+    "design-system",
+    "design-systems",
+    "templates",
+    "skills",
+    "claude-code",
+    "open-design-templates"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
