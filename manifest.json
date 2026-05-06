@@ -90,6 +90,56 @@
       "description": "Publication/journalism — serif headlines, editorial grid, news credibility",
       "category": "Media & Publishing",
       "tags": ["news", "media", "publication", "editorial", "journalism"]
+    },
+    "agency-pro": {
+      "description": "Creative agency portfolio — Space Grotesk, oversized type, maximum impact",
+      "category": "Creative Agency",
+      "tags": ["agency", "portfolio", "bold", "space grotesk"]
+    },
+    "minimal-luxury": {
+      "description": "Aesop/Muji aesthetic — Cormorant Garamond, warm off-white, restrained elegance",
+      "category": "Luxury",
+      "tags": ["luxury", "minimal", "serif", "restraint"]
+    },
+    "neo-brutalism": {
+      "description": "Bold borders, hard shadows, saturated flat colors — raw graphic design",
+      "category": "Bold & Graphic",
+      "tags": ["brutalism", "bold", "borders", "hard-shadow"]
+    },
+    "glassmorphism": {
+      "description": "Frosted glass panels over gradient backgrounds — modern SaaS premium",
+      "category": "Modern UI",
+      "tags": ["glass", "blur", "gradient", "translucent"]
+    },
+    "retro-wave": {
+      "description": "80s synthwave — neon glow, perspective grids, sunset horizons",
+      "category": "Creative & Art",
+      "tags": ["retro", "neon", "synthwave", "vaporwave"]
+    },
+    "isometric-tech": {
+      "description": "Isometric illustrations, soft pastels, Plus Jakarta Sans — tech product aesthetic",
+      "category": "Tech & Product",
+      "tags": ["isometric", "tech", "pastel", "clean"]
+    },
+    "notion-clone": {
+      "description": "Notion's exact aesthetic — warm black text, zero chrome, content-first",
+      "category": "Productivity",
+      "tags": ["notion", "productivity", "wiki", "clean"]
+    },
+    "linear-dark": {
+      "description": "Linear's dark UI — surface elevation, precision type, keyboard-first",
+      "category": "Developer Tools",
+      "tags": ["linear", "dark", "developer", "issue-tracker"]
+    },
+    "aura-glow": {
+      "description": "Ethereal glow panels — luminous borders, ambient light, futuristic premium",
+      "category": "Modern UI",
+      "tags": ["glow", "ai", "futuristic", "luminous"]
+    },
+    "tiktok-style": {
+      "description": "TikTok aesthetic — pink-cyan gradient, black canvas, viral metrics",
+      "category": "Social Media",
+      "tags": ["tiktok", "social", "viral", "gradient"]
     }
   },
   "skills": {
@@ -122,6 +172,36 @@
     },
     "about-page": {
       "description": "About page with company story, team, values, mission, and contact"
+    },
+    "social-media-post": {
+      "description": "Social media graphics for Instagram, LinkedIn, and X with bold typography and on-brand colors"
+    },
+    "instagram-story": {
+      "description": "Instagram story format graphics (1080x1920) with bold headlines, stickers, and CTA overlays"
+    },
+    "event-landing": {
+      "description": "Event landing page with hero, speaker lineup, schedule, and registration CTA"
+    },
+    "job-portal": {
+      "description": "Job listing or job detail page with role description, requirements, benefits, and apply form"
+    },
+    "real-estate": {
+      "description": "Property listing page with hero, details, amenities, floor plan, and enquiry form"
+    },
+    "hackathon-page": {
+      "description": "Hackathon landing page with countdown, prize pool, tracks, sponsors, and team registration"
+    },
+    "podcast-landing": {
+      "description": "Podcast landing page with latest episodes, show description, host bios, and subscribe buttons"
+    },
+    "crypto-dashboard": {
+      "description": "Crypto portfolio dashboard with price display, stats, holdings table, and market overview"
+    },
+    "mobile-onboarding": {
+      "description": "Mobile app onboarding screens with feature highlights, step indicators, and CTA"
+    },
+    "investor-deck": {
+      "description": "Startup pitch deck with problem, solution, market, product, traction, team, and funding ask"
     }
   },
   "templates": {}
