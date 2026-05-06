@@ -21,6 +21,11 @@
       "category": "Food & Delivery",
       "tags": ["food", "delivery", "swiggy", "orange"]
     },
+    "zomato": {
+      "description": "Zomato food delivery — tomato red, restaurant cards, food-hero layout",
+      "category": "Food & Delivery",
+      "tags": ["food", "delivery", "zomato", "red", "restaurant"]
+    },
     "airtel": {
       "description": "Telecom — red + white, Airtel-inspired, bold typography",
       "category": "Telecom",
@@ -32,7 +37,7 @@
       "tags": ["government", "india", "portal", "accessibility"]
     },
     "portfolio-pro": {
-      "description": "Professional portfolio — minimal, serif + sans, dark mode first",
+      "description": "Professional portfolio — minimal, serif, dark mode first",
       "category": "Personal",
       "tags": ["portfolio", "minimal", "professional", "dark-mode"]
     },
@@ -40,6 +45,51 @@
       "description": "SaaS landing — Stripe-inspired, clean purple gradients, startup-grade",
       "category": "SaaS",
       "tags": ["saas", "landing", "startup", "clean"]
+    },
+    "boat-lifestyle": {
+      "description": "boAt D2C electronics — dark + teal gradient, pill buttons, youth brand",
+      "category": "D2C Consumer",
+      "tags": ["d2c", "electronics", "boAt", "dark", "youth"]
+    },
+    "pharmeasy": {
+      "description": "Healthcare pharmacy — blue trust signal, clinical clarity, medicine-safe",
+      "category": "Healthcare",
+      "tags": ["healthcare", "pharma", "pharmeasy", "blue", "clinical"]
+    },
+    "makemytrip": {
+      "description": "Travel booking — orange + teal, flight/hotel cards, urgency indicators",
+      "category": "Travel",
+      "tags": ["travel", "booking", "makemytrip", "flights", "hotels"]
+    },
+    "phonepe": {
+      "description": "PhonePe UPI payments — purple + gold, trust-first, money/cashback accents",
+      "category": "Fintech",
+      "tags": ["fintech", "phonepe", "upi", "payments", "purple"]
+    },
+    "dark-tech": {
+      "description": "Developer tools — terminal dark, monospace accents, information dense",
+      "category": "Developer Tools",
+      "tags": ["developer", "dark", "terminal", "monospace", "code"]
+    },
+    "linkedin-pro": {
+      "description": "Professional networking — LinkedIn blue, pill buttons, corporate trust",
+      "category": "Professional",
+      "tags": ["linkedin", "professional", "b2b", "networking", "corporate"]
+    },
+    "ecommerce-d2c": {
+      "description": "D2C e-commerce — warm neutrals, serif headlines, lifestyle photography",
+      "category": "E-Commerce",
+      "tags": ["d2c", "ecommerce", "fashion", "lifestyle", "warm"]
+    },
+    "dashboard-pro": {
+      "description": "Analytics dashboard — GitHub dark inspired, surface elevation, tabular data",
+      "category": "Analytics",
+      "tags": ["dashboard", "analytics", "dark", "data", "charts"]
+    },
+    "news-media": {
+      "description": "Publication/journalism — serif headlines, editorial grid, news credibility",
+      "category": "Media & Publishing",
+      "tags": ["news", "media", "publication", "editorial", "journalism"]
     }
   },
   "skills": {
@@ -57,6 +107,21 @@
     },
     "appointment-booking": {
       "description": "Service booking UI: calendar, time slots, form, confirmation flow"
+    },
+    "pricing-page": {
+      "description": "Pricing comparison page with 2-4 tiers, feature lists, and CTA buttons"
+    },
+    "blog-post": {
+      "description": "Blog article page with headline, body content, author bio, tags, and related articles"
+    },
+    "docs-page": {
+      "description": "Documentation page with sidebar nav, content sections, and code examples"
+    },
+    "email-signup": {
+      "description": "Email capture landing page with hero, social proof, and privacy assurance"
+    },
+    "about-page": {
+      "description": "About page with company story, team, values, mission, and contact"
     }
   },
   "templates": {}
