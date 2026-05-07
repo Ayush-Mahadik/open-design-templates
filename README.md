@@ -34,7 +34,7 @@ od-templates --all
 
 ## What You Get
 
-### 📦 28 Design Systems
+### 📦 33 Design Systems
 
 Custom design systems not in the default Open Design bundle. Each is a complete `DESIGN.md` that Open Design reads as a design collaborator.
 
@@ -68,6 +68,32 @@ Custom design systems not in the default Open Design bundle. Each is a complete 
 | `notion-clone` | Warm black, zero chrome, content-first |
 | `isometric-tech` | Soft pastels, Plus Jakarta Sans, clean |
 | `portfolio-pro` | Dark mode, Newsreader serif, minimal |
+| `cursor` | Warm cream, Inter + JetBrains Mono, orange accent, cozy dark mode |
+| `vercel` | Black & white precision, Geist font, shadow-as-border technique |
+
+**Infrastructure & Cloud**
+| Design System | Vibe |
+|--------------|------|
+| `stripe` | Signature purple, weight-300 headlines, blue-tinted shadows |
+| `clickhouse` | Yellow-accented, technical documentation style |
+| `composio` | Modern dark with colorful integration icons |
+| `hashicorp` | Enterprise-clean, black and white |
+| `mongodb` | Green leaf branding, developer documentation focus |
+| `sanity` | Red accent, content-first editorial layout |
+
+**Design & Productivity**
+| Design System | Vibe |
+|--------------|------|
+| `airtable` | Colorful, friendly, structured data aesthetic |
+| `cal` | Clean neutral UI, developer-oriented simplicity |
+| `clay` | Organic shapes, soft gradients, art-directed layout |
+| `figma` | Vibrant multi-color, playful yet professional, variable font weights |
+| `framer` | Bold black and blue, motion-first, design-forward, pure void canvas |
+| `intercom` | Friendly blue palette, conversational UI patterns |
+| `miro` | Bright yellow accent, infinite canvas aesthetic |
+| `notion` | Warm minimalism, serif headings, soft surfaces |
+| `pinterest` | Red accent, masonry grid, image-first layout |
+| `webflow` | Blue-accented, polished marketing site aesthetic |
 
 **Creative & Bold**
 | Design System | Vibe |
@@ -176,6 +202,8 @@ npx open-design-templates@latest \
 
 # By category — Developer tools
 npx open-design-templates@latest \
+  --design-system cursor \
+  --design-system vercel \
   --design-system linear-dark \
   --design-system dark-tech \
   --design-system dashboard-pro \
